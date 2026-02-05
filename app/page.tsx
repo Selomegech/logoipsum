@@ -10,7 +10,7 @@ export default function Home() {
           <span className="font-['Arial'] text-[18px] lg:text-[1.2vw] font-bold">logoipsum</span>
         </div>
 
-        <nav className="hidden lg:absolute lg:left-1/2 lg:-translate-x-[0%] lg:flex gap-[1.8vw]">
+        <nav className="hidden lg:absolute lg:left-1/2 lg:-translate-x-[0%] lg:flex gap-[3.8vw]">
           <a href="#" className="font-[var(--font-jost)] text-[0.94vw] font-normal tracking-[0.047vw] text-black uppercase no-underline transition-opacity hover:opacity-70">HOME</a>
           <a href="#" className="font-[var(--font-jost)] text-[0.94vw] font-normal tracking-[0.047vw] text-black uppercase no-underline transition-opacity hover:opacity-70">ABOUT</a>
           <a href="#" className="font-[var(--font-jost)] text-[0.94vw] font-normal tracking-[0.047vw] text-black uppercase no-underline transition-opacity hover:opacity-70">CONTACT</a>
